@@ -37,7 +37,7 @@ const translations = {
         validationMsg: "Please complete the fields marked in red.",
         thankTitle: "THANK YOU!",
         thankMsg: "Your confirmation has been successfully received.",
-        seeYou: "See you in September."
+        seeYou: "See you in California."
     },
     es: {
         menu: "MENÚ",
@@ -74,113 +74,145 @@ const translations = {
         validationMsg: "Por favor completa los campos marcados en rojo.",
         thankTitle: "¡GRACIAS!",
         thankMsg: "Tu confirmación ha sido recibida con éxito.",
-        seeYou: "Nos vemos en Septiembre."
+        seeYou: "Nos vemos en California."
     }
 };
 
-// DATOS DE SECCIONES
+// DATOS DE SECCIONES (DEMO: SIENNA & OLIVER)
 const slidesData = [
     { 
-        img: 'https://instagram.ftij3-2.fna.fbcdn.net/v/t1.15752-9/598702897_762076099484941_6162032456382384969_n.jpg?_nc_cat=106&ccb=7-5&_nc_sid=0024fc&_nc_ohc=r_fU_26-IeoQ7kNvwFjYk9c&_nc_oc=AdlzyNi6JPDbI3HMIMw0yxsUn83W6BVHe7n6ZE11f0AwzsKfYYVQoGsSIoS53_DyC-jSIrS2PvQS2QMUPpPia8Ft&_nc_zt=23&_nc_ht=instagram.ftij3-2.fna&oh=03_Q7cD4AHrdx-x6T6E-FVGl9Df1iCHSJKM8HiwDmGXsVU_1t3eAg&oe=69703463', 
+        // 0. BIOGRAPHY / STORY
+        img: 'https://i.pinimg.com/736x/e9/4b/6f/e94b6f5a4256011d36273347aff8d3df.jpg', 
         subtitle: { en: 'WELCOME', es: 'BIENVENIDOS' }, 
         btnText: { en: 'OUR STORY', es: 'NUESTRA HISTORIA' }, 
-        title: { en: 'ALEXIA & JAVAN', es: 'ALEXIA & JAVAN' }, 
+        title: { en: 'SIENNA & OLIVER', es: 'SIENNA & OLIVER' }, 
         detailsContent: {
-            en: `<p>They say the best loves come when you least expect them. Our story began on an ordinary autumn afternoon, over coffee and nervous laughter that turned into complicity.</p><br><p>Together we have learned that love is not just looking at each other, but looking together in the same direction.</p>`,
-            es: `<p>Dicen que los mejores amores llegan sin avisar. Nuestra historia comenzó una tarde de otoño, entre cafés y risas que se volvieron complicidad.</p><br><p>Juntos hemos aprendido que el amor no es solo mirarse el uno al otro, sino mirar juntos en la misma dirección.</p>`
+            en: `<p>We met by chance in a bookstore in San Francisco. He was looking for architecture, I was looking for poetry.</p><br><p>Five years, two dogs, and endless adventures later, we are ready to write our next chapter together.</p>`,
+            es: `<p>Nos conocimos por casualidad en una librería de San Francisco. Él buscaba arquitectura, yo buscaba poesía.</p><br><p>Cinco años, dos perros e infinitas aventuras después, estamos listos para escribir nuestro siguiente capítulo juntos.</p>`
         }
     },
     { 
-        img: 'https://i.pinimg.com/736x/b2/8c/df/b28cdfecb97da82a8bd56981fe1f8be1.jpg', 
-        subtitle: { en: 'OUR UNION', es: 'NUESTRA UNIÓN' }, 
-        btnText: { en: 'INVITATION', es: 'INVITACIÓN' }, 
-        title: { en: 'WEDDING DAY', es: 'DÍA DE LA BODA' }, 
+        // 1. THE WEDDING
+        img: 'https://i.pinimg.com/736x/6c/82/34/6c8234646eec2ff370afbe3781344617.jpg', 
+        subtitle: { en: 'THE CELEBRATION', es: 'LA CELEBRACIÓN' }, 
+        btnText: { en: 'VIEW LOCATION', es: 'VER UBICACIÓN' }, 
+        title: { en: 'THE WEDDING', es: 'LA BODA' }, 
         detailsContent: {
-            en: `<p><strong>FRIDAY, SEPTEMBER 11, 2026</strong></p><p>Icebreaker at Casa Pedro Domecq</p><br><p><strong>SATURDAY, SEPTEMBER 12, 2026</strong></p><p>Hotel Andana</p><p>Valle de Guadalupe, B.C.</p><br><p>Ceremony & Reception</p><p>(Times to be confirmed)</p>`,
-            es: `<p><strong>VIERNES 11 DE SEPTIEMBRE, 2026</strong></p><p>Rompehielo en Casa Pedro Domecq</p><br><p><strong>SÁBADO 12 DE SEPTIEMBRE, 2026</strong></p><p>Hotel Andana</p><p>Valle de Guadalupe, B.C.</p><br><p>Ceremonia y Recepción</p><p>(Horarios por confirmar)</p>`
+            en: `<p><strong>SATURDAY, JUNE 20, 2026</strong></p><p>Santa Barbara Historical Museum</p><p>136 E De La Guerra St, Santa Barbara, CA</p><br><p>Black Tie Optional</p>`,
+            es: `<p><strong>SÁBADO 20 DE JUNIO, 2026</strong></p><p>Museo Histórico de Santa Bárbara</p><p>136 E De La Guerra St, Santa Bárbara, CA</p><br><p>Etiqueta Opcional</p>`
         }
     },
     { 
-        img: 'https://i.pinimg.com/1200x/35/f5/85/35f585356c793224669a8fe751e09d14.jpg', 
-        subtitle: { en: 'THE BIG DAY', es: 'EL GRAN DÍA' }, 
-        btnText: { en: 'VIEW SCHEDULE', es: 'VER HORARIOS' }, 
+        // 2. ITINERARY (ADAPTADO A TU PEDIDO)
+        img: 'https://i.pinimg.com/736x/13/30/f2/1330f20947d80cdd8135402989b39fe1.jpg', 
+        subtitle: { en: 'SCHEDULE', es: 'HORARIO' }, 
+        btnText: { en: 'VIEW TIMELINE', es: 'VER ITINERARIO' }, 
         title: { en: 'ITINERARY', es: 'ITINERARIO' }, 
         detailsContent: {
-            en: `<p><strong>FRIDAY, SEPT 11</strong></p><p>Details coming soon</p><br><p><strong>SATURDAY, SEPT 12</strong></p><p>Details coming soon</p>`,
-            es: `<p><strong>VIERNES 11 SEPT</strong></p><p>Detalles próximamente</p><br><p><strong>SÁBADO 12 SEPT</strong></p><p>Detalles próximamente</p>`
+            en: `
+            <div style="text-align:center; line-height: 2;">
+                <p><strong>CEREMONY</strong><br>4:00 PM</p>
+                <br>
+                <p><strong>COCKTAIL HOUR</strong><br>5:00 PM</p>
+                <br>
+                <p><strong>DINNER</strong><br>6:30 PM</p>
+                <br>
+                <p><strong>CAKE CUTTING</strong><br>8:30 PM</p>
+                <br>
+                <p><strong>DANCING</strong><br>9:00 PM</p>
+                <br>
+                <p><strong>SEND OFF</strong><br>11:00 PM</p>
+            </div>`,
+            es: `
+            <div style="text-align:center; line-height: 2;">
+                <p><strong>CEREMONIA</strong><br>4:00 PM</p>
+                <br>
+                <p><strong>CÓCTEL</strong><br>5:00 PM</p>
+                <br>
+                <p><strong>CENA</strong><br>6:30 PM</p>
+                <br>
+                <p><strong>PASTEL</strong><br>8:30 PM</p>
+                <br>
+                <p><strong>BAILE</strong><br>9:00 PM</p>
+                <br>
+                <p><strong>DESPEDIDA</strong><br>11:00 PM</p>
+            </div>`
         }
     },
     {
-        // SECCIÓN CULINARY
-        img: 'https://i.pinimg.com/1200x/27/9d/9c/279d9cab577f601a2f1c7c26a825410b.jpg', 
-        subtitle: { en: 'CULINARY EXPERIENCE', es: 'EXPERIENCIA CULINARIA' }, 
-        btnText: { en: 'MEET THE CHEF', es: 'CONOCE AL CHEF' }, 
-        title: { en: 'CATERING', es: 'BANQUETE' }, 
+        // 3. MENU / CULINARY
+        img: 'https://i.pinimg.com/736x/a4/e8/6a/a4e86afd9b41f6cc7553b6b509afce5c.jpg', 
+        subtitle: { en: 'CULINARY', es: 'CULINARIO' }, 
+        btnText: { en: 'THE MENU', es: 'EL MENÚ' }, 
+        title: { en: 'MENU', es: 'MENÚ' }, 
         detailsContent: {
             en: `
             <div class="chef-container">
-                <img src="https://img-sandiegored.buscafs.com/335492/335492_1152x1152.jpg" class="chef-photo" alt="Chef Javier Plascencia">
+                <img src="https://i.pinimg.com/1200x/88/9b/af/889bafde4a9e631fe7a39fe64ee7ada7.jpg" class="chef-photo" alt="Catering">
                 <br><br>
-                <h3>JAVIER PLASCENCIA</h3>
+                <h3>CALIFORNIA CUISINE</h3>
                 <br>
-                <p>We are honored to have the renowned Chef Javier Plascencia leading our culinary experience. Known as the soul of "Baja Med" cuisine, he is a true ambassador of Baja California's flavors.</p>
+                <p>We have curated a farm-to-table experience featuring the best local ingredients from the Central Coast.</p>
                 <br>
-                <p>Prepare your senses for an unforgettable dining journey combining fresh local ingredients with Mediterranean techniques under the stars.</p>
+                <p>Please let us know of any allergies in your RSVP.</p>
             </div>`,
             es: `
             <div class="chef-container">
-                <img src="https://img-sandiegored.buscafs.com/335492/335492_1152x1152.jpg" class="chef-photo" alt="Chef Javier Plascencia">
+                <img src="https://i.pinimg.com/1200x/88/9b/af/889bafde4a9e631fe7a39fe64ee7ada7.jpg" class="chef-photo" alt="Catering">
                 <br><br>
-                <h3>JAVIER PLASCENCIA</h3>
+                <h3>COCINA CALIFORNIANA</h3>
                 <br>
-                <p>Nos sentimos honrados de contar con el reconocido Chef Javier Plascencia a cargo de nuestra experiencia culinaria. Conocido como el alma de la cocina "Baja Med", es un verdadero embajador de los sabores de Baja California.</p>
+                <p>Hemos curado una experiencia "farm-to-table" con los mejores ingredientes locales de la Costa Central.</p>
                 <br>
-                <p>Preparen sus sentidos para un viaje gastronómico inolvidable que combina ingredientes locales frescos con técnicas mediterráneas bajo las estrellas.</p>
+                <p>Por favor indícanos cualquier alergia en tu confirmación.</p>
             </div>`
         }
     },
     { 
-        img: 'https://i.pinimg.com/736x/14/80/b5/1480b5c46a6669798b3a832a08de7317.jpg', 
-        subtitle: { en: 'IMPORTANT DETAILS', es: 'DETALLES IMPORTANTES' }, 
-        btnText: { en: 'GUEST GUIDE', es: 'GUÍA DEL INVITADO' }, 
-        title: { en: 'INFORMATION', es: 'INFORMACIÓN' }, 
+        // 4. DETAILS
+        img: 'https://i.pinimg.com/1200x/61/d1/ce/61d1cedc0578006c93e33768718a96da.jpg', 
+        subtitle: { en: 'GOOD TO KNOW', es: 'IMPORTANTE' }, 
+        btnText: { en: 'GUEST INFO', es: 'INFO INVITADOS' }, 
+        title: { en: 'DETAILS', es: 'DETALLES' }, 
         detailsContent: {
-            en: `<p><strong>DRESS CODE</strong></p><p>Black Tie</p><br><p><strong>CHILDREN</strong></p><p>Adults only event.</p>`,
-            es: `<p><strong>CÓDIGO DE VESTIMENTA</strong></p><p>Etiqueta Rigurosa</p><br><p><strong>NIÑOS</strong></p><p>Evento solo para adultos.</p>`
+            en: `<p><strong>TRANSPORTATION</strong></p><p>Shuttles will be provided from Hotel Californian.</p><br><p><strong>ADULTS ONLY</strong></p><p>We love your kids, but this is a night off for you!</p>`,
+            es: `<p><strong>TRANSPORTE</strong></p><p>Habrá transporte disponible desde el Hotel Californian.</p><br><p><strong>SOLO ADULTOS</strong></p><p>Amamos a sus niños, ¡pero esta noche es libre para ustedes!</p>`
         }
     },
     { 
-        img: 'https://i.pinimg.com/1200x/54/bb/56/54bb56f50739e31d3b6286ef54409aa3.jpg', 
-        subtitle: { en: 'A DETAIL', es: 'UN DETALLE' }, 
+        // 5. REGISTRY
+        img: 'https://i.pinimg.com/1200x/cc/4c/f8/cc4cf87e868d988f5f6434f4c2971733.jpg', 
+        subtitle: { en: 'GIFTS', es: 'REGALOS' }, 
         btnText: { en: 'VIEW REGISTRY', es: 'VER MESA' }, 
-        title: { en: 'REGISTRY', es: 'REGISTRO' }, 
+        title: { en: 'REGISTRY', es: 'MESA' }, 
         detailsContent: {
-            en: `<p>Your presence is our present.</p><br><p><a href="#">Liverpool: 123456</a></p><p><a href="#">Amazon Registry</a></p>`,
-            es: `<p>Su presencia es nuestro regalo.</p><br><p><a href="#">Liverpool: 123456</a></p><p><a href="#">Amazon Registry</a></p>`
+            en: `<p>Your presence is enough, but if you wish to give a gift:</p><br><p><a href="#">Crate & Barrel</a></p><p><a href="#">Bloomingdale's</a></p>`,
+            es: `<p>Su presencia es suficiente, pero si desean tener un detalle:</p><br><p><a href="#">Liverpool</a></p><p><a href="#">Amazon Registry</a></p>`
         }
     },
     { 
-        img: 'https://i.pinimg.com/1200x/4c/9a/69/4c9a69429e1e94c6b2c20d697a29fd7e.jpg', 
-        subtitle: { en: 'RSVP', es: 'CONFIRMA ASISTENCIA' }, 
-        btnText: { en: 'RESERVE SPOT', es: 'RESERVAR LUGAR' }, 
+        // 6. RSVP
+        img: 'https://i.pinimg.com/1200x/75/7d/3c/757d3cc4377d90397033921beba45994.jpg', 
+        subtitle: { en: 'RSVP', es: 'CONFIRMA' }, 
+        btnText: { en: 'RESERVE SPOT', es: 'RESERVAR' }, 
         title: { en: 'RSVP', es: 'RSVP' }, 
         isRSVP: true
     },
     { 
-        img: 'https://i.pinimg.com/1200x/4b/5b/ca/4b5bcac80dfb4b6bdf23fdb1d800806e.jpg', 
-        subtitle: { en: 'QUESTIONS?', es: '¿TIENES DUDAS?' }, 
+        // 7. CONTACT
+        img: 'https://i.pinimg.com/736x/41/6e/71/416e71e8254d813d537f3298b360276a.jpg', 
+        subtitle: { en: 'QUESTIONS?', es: '¿DUDAS?' }, 
         btnText: { en: 'WRITE US', es: 'ESCRIBIRNOS' }, 
         title: { en: 'CONTACT', es: 'CONTACTO' }, 
         detailsContent: {
-            en: `<p>Wedding Planner: Ana (555-123-4567)</p><p>Email: alexiayjavan@gmail.com</p>`,
-            es: `<p>Wedding Planner: Ana (555-123-4567)</p><p>Email: alexiayjavan@gmail.com</p>`
+            en: `<p>Wedding Planner: Sarah (555-987-6543)</p><p>Email: siennaandoliver@gmail.com</p>`,
+            es: `<p>Wedding Planner: Sarah (555-987-6543)</p><p>Email: siennaandoliver@gmail.com</p>`
         }
     }
 ];
 
 // DOM & SWIPER
 const bgLayer = document.getElementById('bg-layer');
-const bgLayerNext = document.getElementById('bg-layer-next'); // ADD THIS LINE
 const subtitleEl = document.getElementById('subtitle');
 const ctaBtn = document.getElementById('cta-btn');
 const langOpts = document.querySelectorAll('.lang-opt');
@@ -188,7 +220,7 @@ const swiperWrapper = document.getElementById('dynamic-swiper-wrapper');
 const mainHero = document.getElementById('main-hero');
 let swiper = null;
 
-// FUNCION RE-CONSTRUIR SWIPER (LÓGICA LIMPIA)
+// FUNCION RE-CONSTRUIR SWIPER
 function rebuildSwiper(initialIndex = 0) {
     if (swiper !== null) {
         swiper.destroy(true, true);
@@ -199,7 +231,6 @@ function rebuildSwiper(initialIndex = 0) {
     slidesData.forEach(slide => {
         const slideDiv = document.createElement('div');
         slideDiv.className = 'swiper-slide';
-        // HTML interno extra para asegurar centrado vertical/horizontal
         slideDiv.innerHTML = `<div class="slide-inner"><h2 class="slide-title">${slide.title[currentLang]}</h2></div>`;
         swiperWrapper.appendChild(slideDiv);
     });
@@ -213,11 +244,7 @@ function rebuildSwiper(initialIndex = 0) {
         initialSlide: initialIndex,
         mousewheel: true, 
         keyboard: { enabled: true },
-        
-        // CORRECCIÓN PARA CELULARES
-        roundLengths: true, // Evita medios pixeles borrosos
-        
-        // Observers para estabilidad
+        roundLengths: true, 
         observer: true, 
         observeParents: true,
 
@@ -229,9 +256,8 @@ function rebuildSwiper(initialIndex = 0) {
     });
 }
 
-// CARGA INICIAL ANTI-BUG (ESPERA A FUENTES)
+// CARGA INICIAL
 window.addEventListener('load', () => {
-    // Importante: Esperar a que la fuente esté lista para calcular ancho
     document.fonts.ready.then(() => {
         rebuildSwiper(0);
         setTimeout(() => {
@@ -290,22 +316,17 @@ function updateLanguage() {
     }
 }
 
-// UPDATE CONTENT (Background Variable)
+// UPDATE CONTENT
 function updateContent(index) {
     const data = slidesData[index];
     if(!data) return;
     
-    // Fade out rápido
     bgLayer.style.opacity = '0';
-    
     subtitleEl.style.opacity = '0';
     ctaBtn.style.opacity = '0';
     
     setTimeout(() => {
-        // Cambiar imagen mientras está invisible
         bgLayer.style.setProperty('--bg-img', `url('${data.img}')`);
-        
-        // Fade in inmediato
         bgLayer.style.opacity = '1';
         
         subtitleEl.textContent = data.subtitle[currentLang];
@@ -313,7 +334,7 @@ function updateContent(index) {
         ctaBtn.setAttribute('href', data.btnLink || '#');
         subtitleEl.style.opacity = '1';
         ctaBtn.style.opacity = '1';
-    }, 400); // Mismo tiempo que la transición CSS
+    }, 400); 
 }
 
 // BOTON RESERVE (HEADER)
@@ -326,7 +347,7 @@ if(reserveBtn) {
     });
 }
 
-// LOGICA GENERAL
+// MENU LOGIC
 const mainLogo = document.getElementById('main-logo');
 mainLogo.addEventListener('click', () => {
     swiper.slideTo(0);
@@ -368,6 +389,7 @@ menuOverlay.addEventListener('click', (e) => { if (e.target === menuOverlay) tog
 homeBtn.addEventListener('click', () => { swiper.slideTo(0); toggleMenu(); closeDetailsMode(); });
 contactBtn.addEventListener('click', () => { swiper.slideTo(7); toggleMenu(); closeDetailsMode(); });
 
+// DETAILS LOGIC
 const detailsBar = document.getElementById('details-bar');
 const detailsContentBox = document.getElementById('details-content-box');
 const detailBarTitle = document.getElementById('detail-bar-title');
@@ -430,10 +452,11 @@ function initRSVPLogin() {
             checkBtn.addEventListener('click', () => {
                 const code = codeInput.value.toUpperCase().trim();
                 let guests = 0;
+                // CÓDIGOS BODA
                 if (code === 'BODA1') guests = 1;
                 else if (code === 'BODA2') guests = 2;
-                else if (code === 'BODA3') guests = 3;
-                else if (code === 'FAMILIA4') guests = 4;
+                else if (code === 'BODA3' || code === 'FAMILIA3') guests = 3;
+                else if (code === 'BODA4') guests = 4;
 
                 if (guests > 0) {
                     generateRSVPForm(guests);
@@ -490,7 +513,7 @@ function generateRSVPForm(count) {
         document.getElementById('rsvp-submit-final').addEventListener('click', (e) => {
             const btn = e.target;
             let isValid = true;
-            let formData = { _subject: `New RSVP (${currentLang.toUpperCase()})`, _captcha: "false" };
+            let formData = { _subject: `Wedding RSVP (${currentLang.toUpperCase()})`, _captcha: "false" };
 
             for (let i = 1; i <= count; i++) {
                 const nameInput = document.getElementById(`name_${i}`);
@@ -530,7 +553,7 @@ function generateRSVPForm(count) {
 
             if(email1) formData["Contact_Email"] = email1;
             if(tel1) formData["Contact_Phone"] = tel1;
-            if(message) formData["Message_For_Couple"] = message;
+            if(message) formData["Message"] = message;
             if(song) formData["Song_Request"] = song;
 
             const warningMsg = document.getElementById('form-warning');
@@ -540,6 +563,21 @@ function generateRSVPForm(count) {
                 btn.textContent = t.sending;
                 btn.disabled = true;
 
+                // --- MODO DEMO (SIN CORREOS) ---
+                console.log("DATOS A ENVIAR (SIMULACIÓN):", formData);
+
+                setTimeout(() => {
+                    // Simulación de éxito inmediato
+                    detailBodyText.innerHTML = `
+                        <div style="text-align:center; padding: 40px 0;">
+                            <h3 class="story-heading">${t.thankTitle}</h3>
+                            <p>${t.thankMsg}</p>
+                            <br><p>${t.seeYou}</p>
+                        </div>
+                    `;
+                }, 1500); // 1.5 segundos de espera falsa para realismo
+
+                /* --- CÓDIGO REAL (Descomentar para activar correos) ---
                 fetch("https://formsubmit.co/ajax/madebyslivermx@gmail.com", {
                     method: "POST",
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -561,6 +599,8 @@ function generateRSVPForm(count) {
                     btn.disabled = false;
                     alert("Network error. Please try again.");
                 });
+                */
+                
             } else {
                 warningMsg.style.display = 'block';
             }
@@ -617,13 +657,7 @@ musicBtn.addEventListener('click', () => {
     else { bgMusic.play(); icon.classList.replace('fa-play', 'fa-pause'); isPlaying = true; }
 });
 
-// LOGICA DE VISIBILIDAD (PAUSAR MUSICA AL SALIR)
 document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
-        bgMusic.pause();
-    } else {
-        if (isPlaying) {
-            bgMusic.play();
-        }
-    }
+    if (document.hidden) { bgMusic.pause(); } 
+    else { if (isPlaying) { bgMusic.play(); } }
 });
